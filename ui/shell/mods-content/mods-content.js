@@ -421,7 +421,7 @@ class ModsContent extends Panel {
     }
     const toggleEnableButton = MustGetElement(".toggle-enable", this.Root);
     const modHandles = [this.selectedModHandle];
-    let allowed = false;
+    let allowed;
     if (this.selectedMod.enabled) {
       const canDisableModResult = Modding.canDisableMods(modHandles);
       allowed = canDisableModResult.status == 0;
